@@ -1,9 +1,0 @@
-{
-  "private": true,
-  "type": "module",
-  "scripts": {
-    "build": "esbuild main.tsx comic.worker.ts --bundle --minify --format=esm --jsx=automatic --define:process.env.NODE_ENV='\"production\"' --entry-names=[name] --outdir=.. && mv ../main.js ../app.js && mv ../comic.worker.js ../worker.js && tailwindcss -i styles.css -o ../style.css --minify"
-  },
-  "dependencies": { "react": "19.2.0", "react-dom": "19.2.0", "fflate": "0.8.2", "lucide-react": "0.510.0" },
-  "devDependencies": { "esbuild": "0.25.5", "tailwindcss": "4.1.11", "@tailwindcss/cli": "4.1.11" }
-}
